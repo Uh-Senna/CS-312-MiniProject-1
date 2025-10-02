@@ -1,0 +1,11 @@
+body {
+  background: lightgrey;
+}
+
+.card {
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+footer {
+  margin-top: 24px;
+}
